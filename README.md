@@ -1,4 +1,4 @@
-# AI-Driven Medical Detection and Diagnosis Using Chest X-Ray Imaging: Tuberculosis Classification
+# 🧠 AI-Driven Medical Detection and Diagnosis Using Chest X-Ray Imaging: Tuberculosis Classification 🩺
 
 This repository contains a deep learning pipeline designed to automatically detect Tuberculosis (TB) from chest X-ray images. Built with Python, TensorFlow, and Keras, the project leverages transfer learning to achieve highly accurate binary classification (TB vs. Normal), serving as a robust AI-driven medical diagnostic tool.
 
